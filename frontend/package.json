@@ -1,0 +1,11 @@
+{
+  "name": "unique-chat-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "uuid": "^9.0.0",
+    "framer-motion": "^10.0.0"
+  }
+}
